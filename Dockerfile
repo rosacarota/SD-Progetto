@@ -10,7 +10,7 @@ COPY src ./src
 RUN mvn clean package -DskipTests
 
 # === Runtime stage: lightweight Tomcat container ===
-FROM tomcat:9.0.113-jdk11
+FROM tomcat:9.0.115-jdk11
 
 # Remove default Tomcat applications
 RUN rm -rf /usr/local/tomcat/webapps/*
